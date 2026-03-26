@@ -1,0 +1,6 @@
+id=httpcanary_reqable_proxypin_magisk
+name=Httpcanary Reqable Proxypin Certificate Installer
+version=v1.0
+versionCode=1
+author=King
+description=Install httpcanary reqable proxypin CA certificate into System CA Store.
